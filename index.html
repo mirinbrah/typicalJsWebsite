@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Типовой сайт</title>
+    <link rel="stylesheet" href="static/css/style.css">
+    
+</head>
+<body>
+
+    <header>
+        <div class="logo">MySite</div>
+        <nav>
+            <ul id="nav-list">
+                <li><a href="#">Главная</a></li>
+                <li><a href="#">О нас</a></li>
+                <li><a href="#">Контакты</a></li>
+            </ul>
+        </nav>
+        <div class="controls">
+            <button class="btn" id="theme-toggle">🌙</button>
+            <div class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Приветствую на сайте</h1>
+            <p>Это пример типовой разметки с JS событиями.</p>
+            <br>
+            <button class="btn" id="open-modal-btn">Открыть окно</button>
+        </section>
+
+        <section class="tabs-container">
+            <div class="tab-buttons">
+                <button class="tab-btn active" data-tab="tab1">Инфо</button>
+                <button class="tab-btn" data-tab="tab2">Детали</button>
+                <button class="tab-btn" data-tab="tab3">Отзывы</button>
+            </div>
+            <div class="tab-content active" id="tab1">
+                <h2>Основная информация</h2>
+                <p>Здесь содержится текст первой вкладки. Ничего лишнего.</p>
+            </div>
+            <div class="tab-content" id="tab2">
+                <h2>Технические детали</h2>
+                <p>Параметры, списки и другие данные второй вкладки.</p>
+            </div>
+            <div class="tab-content" id="tab3">
+                <h2>Отзывы пользователей</h2>
+                <p>Все очень нравится, работает отлично.</p>
+            </div>
+        </section>
+
+        <section class="grid-section">
+            <div class="card">
+                <h3>Карточка 1</h3>
+                <p>Описание элемента.</p>
+                <button class="btn action-btn">Действие</button>
+            </div>
+            <div class="card">
+                <h3>Карточка 2</h3>
+                <p>Описание элемента.</p>
+                <button class="btn action-btn">Действие</button>
+            </div>
+            <div class="card">
+                <h3>Карточка 3</h3>
+                <p>Описание элемента.</p>
+                <button class="btn action-btn">Действие</button>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal">
+            <span class="close-modal" id="close-modal">&times;</span>
+            <h2>Модальное окно</h2>
+            <p>Вы нажали на кнопку и открыли это окно. Стили изменились через добавление класса.</p>
+            <br>
+            <button class="btn" id="modal-action-btn">Понятно</button>
+        </div>
+    </div>
+    <script src="static/js/script.js"></script>
+</body>
+</html>
